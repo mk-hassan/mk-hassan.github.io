@@ -1,0 +1,3 @@
+- The main time killer is rereading the questions
+- Staring at the problem (Take actions on what you've read till now)
+- Instead of brain forcing a **Trick** and wasting you time remembering the trick, just do it the simplest way (simple multiplication for example)

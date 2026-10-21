@@ -1,0 +1,11 @@
+
+|    Word     |                                          meaning                                          |                    sentence 1                     |                           sentence 2                            |
+| :---------: | :---------------------------------------------------------------------------------------: | :-----------------------------------------------: | :-------------------------------------------------------------: |
+|   abound    |                              be present in large quantities                               |             fish abound in this lake              |            opportunities abound out of this country             |
+|  amorphous  |                                Unclear, Lacking structure                                 | The project is amorphous, and the plan is unclear |                the cloud shape totally amorphous                |
+|   austere   | 1. Character: bold and stern<br>2. Locations: Lacking luxury and extremely harsh (simple) |        The teacher looks austere but fair         |    My dream room has no furniture and has an austere design     |
+|    belie    |                               give a false impression, mask                               |           Her smile belied her sadness            |        His generosity belies the poverty he suffers from        |
+| capricious  |                                having varying mode, fickle                                |       The weather in capricious this summer       | Our president is capricious, he can start a war out of no where |
+|  congenial  |                   1. perosn: likable or friendly<br>2. thing: enjoyable                   |                                                   |                                                                 |
+|  cerebral   |                           related to the brain, or intellicual                            |                                                   |                                                                 |
+| conspicuous |                                  easily noticed, obvious                                  |       Dora searches for conspicuous things        |                                                                 |

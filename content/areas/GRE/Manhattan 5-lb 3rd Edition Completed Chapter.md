@@ -1,0 +1,5 @@
+- [x] Ch07 - Arithmetic
+- [x] Ch11 - Fractions and Decimals
+- [x] Ch12 - Percents
+- [x] Ch15 - Number Properties
+- [x] Ch20 - Ratios
