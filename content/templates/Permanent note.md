@@ -5,6 +5,5 @@ date: "{{date}}"
 time: "{{time}}"
 parent:
 childs:
-folgezettel:
 reference:
 ---

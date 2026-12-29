@@ -7,7 +7,6 @@ date: 16-08-2026
 time: 19:15
 parent:
 childs:
-folgezettel:
 reference:
 ---
 - 30 minutes + (10min paper based or 2min on computer for quick recheck)
