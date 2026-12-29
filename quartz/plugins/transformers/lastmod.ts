@@ -16,6 +16,11 @@ const defaultOptions: Options = {
 const iso8601DateOnlyRegex = /^\d{4}-\d{2}-\d{2}$/
 
 function coerceDate(fp: string, d: any): Date {
+  // The vault uses DD-MM-YYYY. Normalize it before applying the date-only timezone rule.
+  if (typeof d === "string") {
+    d = d.replace(/^(\d{2})-(\d{2})-(\d{4})$/, "$3-$2-$1")
+  }
+
   // check ISO8601 date-only format
   // we treat this one as local midnight as the normal
   // js date ctor treats YYYY-MM-DD as UTC midnight
